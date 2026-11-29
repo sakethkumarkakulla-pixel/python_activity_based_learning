@@ -1,0 +1,80 @@
+Assumptions
+The original assignment specifies progressive consumption slabs, fixed charges, surcharges, rebates and monthly comparisons. It does not provide specific tariff rates or surcharge percentages.
+
+Therefore, we will use the following demonstration assumptions.
+3.1 Electricity tariff slabs
+Consumption	Rate
+First 100 units	₹2 per unit
+Next 100 units (101–200)	₹3 per unit
+Above 200 units	₹5 per unit
+
+These are progressive slabs. Each rate applies only to the units within its respective slab.
+
+For example, if a household consumes 250 units:
+- First 100 units: 100 × ₹2 = ₹200
+- Next 100 units: 100 × ₹3 = ₹300
+- Remaining 50 units: 50 × ₹5 = ₹250
+Total energy charge = ₹750.
+3.2 Additional charges
+Component	Demonstration rule
+Fixed charge	₹50 per month
+Surcharge	10% of energy charge if consumption exceeds 300 units
+Rebate	5% of energy charge if consumption is 100 units or less
+Unusual increase	Monthly bill increases by more than 20%
+
+3.3 Calculation formula
+First calculate energy charges:
+\[
+E =
+\begin{cases}
+2U & U \leq 100\\
+200+3(U-100) & 100 < U \leq 200\\
+500+5(U-200) & U > 200
+\end{cases}
+\]
+
+Where \(U\) is the monthly electricity consumption in units.
+
+Then calculate:
+\[
+Surcharge =
+\begin{cases}
+0.10E & U>300\\
+0 & \text{otherwise}
+\end{cases}
+\]
+
+\[
+Rebate =
+\begin{cases}
+0.05E & U\leq100\\
+0 & \text{otherwise}
+\end{cases}
+\]
+
+Final bill:
+\[
+\boxed{Bill=E+50+Surcharge-Rebate}
+\]
+
+3.4 Monthly comparison
+The percentage increase is:
+\[
+Increase\% =
+\frac{CurrentBill-PreviousBill}{PreviousBill}\times100
+\]
+
+If the increase exceeds 20%, the program displays:
+
+UNUSUAL INCREASE DETECTED
+
+Otherwise, it displays:
+
+NORMAL BILL VARIATION
+3.5 Input restrictions
+- Household count: 1–20.
+- Number of months: 2–12.
+- Electricity consumption: 0–100,000 units.
+- Household name must not be empty.
+- Negative readings and non-numeric inputs are rejected.
+All these values are demonstration assumptions, not official electricity-board tariff rules.

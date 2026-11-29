@@ -1,0 +1,60 @@
+Assumptions
+The original assignment does not specify actual hospital prices, concession percentages or payment-classification thresholds. Therefore, the following are demonstration assumptions for our project, not official hospital policies.
+3.1 Consultation charges
+Consultation type	Charge
+General consultation	₹300
+Specialist consultation	₹500
+
+3.2 Diagnostic charges
+Diagnostic test	Charge
+Blood test	₹200
+X-ray	₹500
+ECG	₹400
+Ultrasound	₹1,000
+CT scan	₹2,500
+
+Patients may select multiple diagnostic tests.
+3.3 Treatment charges
+Treatment charges will be entered by the user.
+
+For demonstration purposes:
+- Minimum treatment charge: ₹0.
+- Maximum treatment charge: ₹500,000.
+3.4 Conditional concessions
+Patient condition	Concession
+Senior citizen (age 60 or above)	10% of consultation charge
+Low-income patient (annual income up to ₹150,000)	15% of treatment charge
+
+If both conditions apply, both concessions can be combined, subject to a maximum total concession of 20% of the subtotal.
+3.5 Payment classification policy
+Payment condition	Classification
+Amount paid equals final bill	FULLY PAID
+Amount paid is greater than zero but less than final bill	PARTIALLY PAID
+Amount paid is zero	UNPAID
+
+The patient cannot pay more than the final payable amount in this demonstration system.
+3.6 Billing formula
+\[
+Subtotal = Consultation + Diagnostics + Treatment
+\]
+
+\[
+Concession = SeniorDiscount + IncomeDiscount
+\]
+
+\[
+FinalBill = Subtotal - Concession
+\]
+
+\[
+Outstanding = FinalBill - AmountPaid
+\]
+
+3.7 Input validation
+- Patient name cannot be empty.
+- Patient age must be between 0 and 120.
+- Patient count must be between 1 and 20.
+- All charges must be non-negative.
+- Annual income cannot be negative.
+- Payment cannot exceed the final bill.
+- Invalid numeric inputs must be rejected.

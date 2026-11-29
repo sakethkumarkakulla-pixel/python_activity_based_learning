@@ -1,0 +1,130 @@
+Test Cases
+We will use eight test cases to verify the correctness of the billing system.
+Test case summary
+Test	Input / condition	Expected result
+TC01	Multiple products, subtotal ₹48,700	Discount capped at ₹1,000
+TC02	Subtotal ₹1,999.99	0% discount
+TC03	Subtotal exactly ₹2,000	5% discount
+TC04	Subtotal ₹4,999.99	5% discount
+TC05	Subtotal exactly ₹5,000	10% discount
+TC06	Subtotal ₹20,000	Maximum ₹1,000 concession
+TC07	Invalid product category	Rejected and requested again
+TC08	Quantity entered as 0	Rejected and requested again
+
+TC01 – Multiple product billing
+Input:
+Product	Category	Unit price	Quantity
+Laptop	Electronics	₹45,000	1
+T-Shirt	Clothing	₹1,200	2
+Rice	Grocery	₹800	1
+Python Book	Books	₹500	1
+
+Calculations:
+\[
+Subtotal=45000+2400+800+500
+\]
+
+\[
+Subtotal=₹48,700
+\]
+
+Discount:
+\[
+10\%\times48700=₹4,870
+\]
+
+Maximum discount is ₹1,000.
+
+Therefore:
+\[
+FinalDiscount=₹1,000
+\]
+
+Category-wise tax calculations:
+Product	Taxable amount	Tax rate	Tax
+Laptop	₹44,075.98	18%	₹7,933.68
+T-Shirt	₹2,350.72	12%	₹282.09
+Rice	₹783.57	5%	₹39.18
+Python Book	₹489.73	0%	₹0
+
+Total tax:
+\[
+7933.68+282.09+39.18=₹8,254.95
+\]
+
+Final amount:
+\[
+48700-1000+8254.95
+\]
+
+Expected final bill: ₹55,954.95
+TC02 – Below first discount threshold
+Input:
+- Product: Rice
+- Category: Grocery
+- Price: ₹1,999.99
+- Quantity: 1
+Expected:
+- Subtotal: ₹1,999.99
+- Discount: ₹0
+- Tax: ₹100.00
+- Final amount: ₹2,099.99
+TC03 – Exactly ₹2,000
+Input:
+- Product: Clothing
+- Price: ₹2,000
+- Quantity: 1
+Expected:
+- Discount: ₹100 (5%)
+- Taxable amount: ₹1,900
+- Tax: ₹228
+- Final amount: ₹2,128
+TC04 – Just below ₹5,000
+Input:
+- Product: Books
+- Price: ₹4,999.99
+- Quantity: 1
+Expected:
+- Discount: ₹250
+- Tax: ₹0
+- Final amount: ₹4,749.99
+TC05 – Exactly ₹5,000
+Input:
+- Product: Books
+- Price: ₹5,000
+- Quantity: 1
+Expected:
+- Discount: ₹500 (10%)
+- Tax: ₹0
+- Final amount: ₹4,500
+TC06 – Maximum discount restriction
+Input:
+- Product: Electronics
+- Price: ₹20,000
+- Quantity: 1
+Expected:
+- Calculated discount: ₹2,000
+- Allowed discount: ₹1,000
+- Taxable amount: ₹19,000
+- Tax: ₹3,420
+- Final amount: ₹22,420
+TC07 – Invalid category
+Input:
+Enter product category: Furniture
+
+
+Expected:
+Invalid category. Please select a listed category.
+
+
+The program must request the category again.
+TC08 – Invalid quantity
+Input:
+Enter quantity: 0
+
+
+Expected:
+Invalid input. Enter a value between 1 and 1000
+
+
+The program must request the quantity again.

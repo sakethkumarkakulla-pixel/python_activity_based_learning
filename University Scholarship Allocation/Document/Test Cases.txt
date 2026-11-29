@@ -1,0 +1,17 @@
+Test Cases
+The following test cases are designed to check normal operation, boundary values, rejection conditions, tie-breaking and input validation.
+Test	Input / condition	Expected result
+TC01	All five subjects 90, attendance 90%, income ₹1,50,000	Eligible; aggregate 90%
+TC02	All five subjects 75, attendance 75%, income ₹2,50,000	Eligible at all three boundary limits
+TC03	Subject marks 90, 90, 90, 90, 39	Rejected due to English subject mark
+TC04	All subjects 80, attendance 74%, income ₹1,00,000	Rejected due to attendance
+TC05	All subjects 90, attendance 90%, income ₹2,50,001	Rejected due to income
+TC06	Equal aggregate, different attendance	Higher-attendance student ranked first
+TC07	Enter a letter instead of a mark	Program displays an error and asks again
+TC08	More eligible applicants than quota	First three selected; remaining eligible students waitlisted
+
+Boundary conditions: TC02 verifies that values exactly equal to the minimum and maximum permitted limits are accepted.
+
+Invalid input: TC07 checks that the program does not crash when a non-numeric value is entered.
+
+For TC06, the income and name tie-breakers should also be tested when attendance is equal.

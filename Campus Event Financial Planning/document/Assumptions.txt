@@ -1,0 +1,124 @@
+Assumptions
+The college assignment does not specify exact event costs, registration fees or sponsorship amounts. Therefore, the following are demonstration assumptions.
+A. Financial assumptions
+Parameter	Demonstration assumption
+Number of registered participants	1–100,000
+Venue cost	₹15,000
+Equipment cost	₹8,000
+Catering cost per participant	₹250
+Transport cost per participant	₹100
+Certificate cost per participant	₹30
+Registration fee per participant	₹500
+Sponsorship contribution	₹8,000
+
+B. Expense classification
+Fixed expenses
+
+These expenses do not change with the number of participants.
+- Venue rental.
+- Equipment rental.
+Variable expenses
+
+These expenses depend on the number of participants.
+- Catering.
+- Transportation.
+- Certificates.
+C. Mathematical formulas
+1. Total fixed cost
+\[
+FC=VenueCost+EquipmentCost
+\]
+
+2. Variable cost per participant
+\[
+VC=Catering+Transport+Certificate
+\]
+
+3. Total variable cost
+\[
+TVC=VC\times Participants
+\]
+
+4. Total event expenditure
+\[
+TEC=FC+TVC
+\]
+
+5. Participant contribution
+\[
+PC=RegistrationFee\times Participants
+\]
+
+6. Total available funds
+\[
+TAF=PC+Sponsorship
+\]
+
+7. Financial shortfall
+\[
+Shortfall=\max(0,TEC-TAF)
+\]
+
+8. Financial surplus
+\[
+Surplus=\max(0,TAF-TEC)
+\]
+
+9. Contribution margin per participant
+\[
+CM=RegistrationFee-VC
+\]
+
+10. Minimum registration count for break-even
+
+When the sponsorship is lower than fixed expenses and the contribution margin is positive:
+\[
+N=\left\lceil\frac{FC-Sponsorship}{CM}\right\rceil
+\]
+
+Here, \(N\) is the minimum number of registrations required to cover the fixed costs after sponsorship.
+
+If sponsorship already covers the fixed expenses, the minimum registration count is zero.
+
+If the registration fee does not exceed the variable cost per participant and sponsorship cannot cover the fixed expenses, break-even is not possible under the assumed pricing.
+D. Demonstration calculation
+Suppose the college organizes an event with 100 registered participants.
+
+Fixed expenses
+Expense	Amount
+Venue	₹15,000
+Equipment	₹8,000
+Total fixed cost	₹23,000
+
+Variable expenses
+Expense	Calculation	Amount
+Catering	100 × 250	₹25,000
+Transport	100 × 100	₹10,000
+Certificates	100 × 30	₹3,000
+Total variable cost		₹38,000
+
+Financial summary
+Parameter	Amount
+Total event expenditure	₹61,000
+Registration contributions	₹50,000
+Sponsorship	₹8,000
+Total available funds	₹58,000
+Financial shortfall	₹3,000
+
+Contribution margin:
+\[
+500-(250+100+30)=₹120
+\]
+
+Minimum registrations for break-even:
+\[
+N=\left\lceil\frac{23000-8000}{120}\right\rceil
+\]
+
+\[
+N=\lceil125\rceil=125
+\]
+
+Therefore, the event needs at least 125 registrations to break even under these assumptions.
+
+Note: The financial shortfall is calculated using the actual 100 registrations. The break-even count is a separate planning calculation.

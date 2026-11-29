@@ -1,0 +1,31 @@
+Algorithm
+1. Start the program.
+2. Display the travel budget analysis system title.
+3. Define the currency conversion fee as 2%.
+4. Set the base currency to INR.
+5. Ask the user to enter the total travel budget.
+6. Validate the budget.
+7. Ask the user to enter the number of expense records.
+8. Validate the number of records.
+9. Create an empty list to store travel expenses.
+10. For every expense record:
+    - Accept the expense category.
+    - Accept the currency code.
+    - Accept the foreign currency amount.
+    - Accept the exchange rate.
+11. Validate all entered details.
+12. Convert the foreign amount into INR.
+13. Calculate the conversion fee.
+14. Calculate the total expense including the fee.
+15. Store the expense details and calculated results.
+16. Repeat until all expense records are processed.
+17. Calculate the total travel expenditure.
+18. Group expenses according to their categories.
+19. Identify the category with the highest expenditure.
+20. Compare total expenditure against the travel budget.
+21. Calculate the remaining budget or excess spending.
+22. Calculate budget utilization percentage.
+23. Display the itemized travel expense report.
+24. Display the largest expense category.
+25. Display the final budget status.
+26. Stop the program.

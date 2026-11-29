@@ -1,0 +1,30 @@
+Test Cases
+Use these test cases to verify your program.
+Test	Input / condition	Expected result
+TC01	80 units	Bill ₹202
+TC02	100 units	Bill ₹240
+TC03	150 units	Bill ₹400
+TC04	200 units	Bill ₹550
+TC05	250 units	Bill ₹800
+TC06	350 units	Bill ₹1,425
+TC07	0 units	Bill ₹50
+TC08	301 units	Surcharge applies
+TC09	Negative units	Rejected
+TC10	Enter letters instead of units	Error message; input requested again
+
+Monthly comparison test
+Household	Month 1	Month 2	Month 3
+Asha	80 units	150 units	260 units
+Ravi	100 units	100 units	350 units
+
+Expected billing results:
+Household	Month 1 bill	Month 2 bill	Month 3 bill
+Asha	₹202	₹400	₹850
+Ravi	₹240	₹240	₹1,425
+
+Expected unusual increase detection:
+- Asha, Month 2: 98.02% increase – Unusual.
+- Asha, Month 3: 112.50% increase – Unusual.
+- Ravi, Month 2: 0% increase – Normal.
+- Ravi, Month 3: 493.75% increase – Unusual.
+These results use the demonstration assumptions defined in Section 3.

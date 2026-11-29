@@ -1,0 +1,30 @@
+Algorithm
+1. Start the program.
+2. Define consultation charges and diagnostic test charges.
+3. Define concession percentages and eligibility conditions.
+4. Ask the user to enter the number of patients.
+5. For each patient:
+   - Enter patient name.
+   - Enter age.
+   - Enter annual family income.
+   - Select consultation type.
+   - Select diagnostic tests.
+   - Enter treatment charges.
+6. Validate all inputs.
+7. Calculate the consultation charge.
+8. Calculate the total diagnostic charge.
+9. Calculate the treatment charge.
+10. Calculate the subtotal.
+11. Check whether the patient qualifies for senior-citizen concession.
+12. Check whether the patient qualifies for low-income concession.
+13. Calculate the combined concession and apply the maximum concession limit.
+14. Calculate the final payable bill.
+15. Ask the patient to enter the amount paid.
+16. Validate that the payment is not greater than the final bill.
+17. Calculate the outstanding balance.
+18. Classify the patient as fully paid, partially paid or unpaid.
+19. Store the patient record in a list using a tuple.
+20. Repeat the process for all patients.
+21. Display the consolidated hospital billing report.
+22. Calculate total revenue received and total outstanding payments.
+23. Stop the program.

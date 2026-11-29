@@ -1,0 +1,27 @@
+Algorithm
+1. Start the program.
+2. Display the retail billing system title.
+3. Define product categories and their tax rates.
+4. Define discount thresholds and maximum concession.
+5. Ask the customer for the number of products.
+6. Validate the number of products.
+7. For each product:
+   - Accept product name.
+   - Accept product category.
+   - Accept unit price.
+   - Accept quantity.
+   - Validate all inputs.
+   - Calculate the product amount.
+   - Store product information.
+8. Calculate the total purchase subtotal.
+9. Determine the applicable discount percentage.
+10. Calculate the discount amount.
+11. Compare the discount with the maximum concession limit.
+12. Distribute the final discount proportionately among products.
+13. Calculate the taxable amount of each product.
+14. Apply the relevant category-specific tax rate.
+15. Calculate the total tax.
+16. Calculate the final payable amount.
+17. Display the itemized invoice.
+18. Display the total discount, tax and final amount.
+19. Stop the program.

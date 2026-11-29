@@ -1,0 +1,26 @@
+Algorithm
+1. Start the program.
+2. Define the mobile plan details, including price, validity, data, calling minutes and SMS.
+3. Define excess usage charges.
+4. Ask the customer to enter their data requirements.
+5. Ask for calling minutes and SMS requirements.
+6. Ask for required validity and available budget.
+7. Validate all customer inputs.
+8. Create a list to store evaluated mobile plans.
+9. Process each available mobile plan:
+   - Read the plan price and included usage.
+   - Calculate excess data usage.
+   - Calculate excess calling usage.
+   - Calculate excess SMS usage.
+10. Calculate excess charges for each usage category.
+11. Calculate the total estimated plan cost.
+12. Check whether the plan satisfies the required validity.
+13. Check whether the total cost is within the customer's budget.
+14. Mark the plan as eligible or not eligible.
+15. Store the calculated results.
+16. Display a comparison table of all plans.
+17. Identify the eligible plan with the lowest estimated cost.
+18. If costs are equal, prefer the plan with longer validity.
+19. Display the recommended plan and its estimated cost.
+20. If no plan is eligible, display an appropriate message.
+21. Stop the program.

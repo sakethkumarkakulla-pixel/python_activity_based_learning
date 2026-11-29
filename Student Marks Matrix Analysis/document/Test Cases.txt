@@ -1,0 +1,110 @@
+Test Cases
+We will use six test cases to check different program conditions.
+Test	Input condition	Expected result
+TC01	Normal four-student dataset	Correct student and subject analysis
+TC02	All students score 100	Average 100; no low subjects
+TC03	All students score 0	Average 0; all subjects low
+TC04	Marks entered as -5 or 105	Invalid marks rejected
+TC05	One student and one subject	Correct single-record analysis
+TC06	Duplicate student or subject name	Duplicate name rejected
+
+TC01 – Normal scenario
+Input matrix:
+Anil    85  78  92  88
+Bhavya  90  88  95  91
+Chandu  65  72  68  70
+Divya   78  82  75  80
+
+
+Expected calculations:
+Student	Total	Average
+Anil	343	85.75
+Bhavya	364	91.00
+Chandu	275	68.75
+Divya	315	78.75
+
+Subject averages:
+Subject	Average	Classification
+Mathematics	79.50	LOW
+Physics	80.00	NORMAL
+Programming	82.50	NORMAL
+English	82.25	NORMAL
+
+Expected top performer: Bhavya.
+
+Expected overall class average: 81.06.
+TC02 – Maximum marks
+Input:
+Number of students: 2
+Number of subjects: 2
+
+Student A: 100, 100
+Student B: 100, 100
+
+
+Expected result:
+- Student averages: 100.
+- Subject averages: 100.
+- Highest marks: 100.
+- Lowest marks: 100.
+- No low-performing subjects.
+- Top performer: Student A (first student in a tie).
+TC03 – Minimum marks
+Input:
+Number of students: 2
+Number of subjects: 2
+
+Student A: 0, 0
+Student B: 0, 0
+
+
+Expected result:
+- Student averages: 0.
+- Subject averages: 0.
+- All subjects classified as LOW.
+- Highest marks: 0.
+- Lowest marks: 0.
+- Overall average: 0.
+TC04 – Invalid marks
+Input sequence:
+Enter marks in Mathematics: -5
+
+
+Expected message:
+Invalid input. Enter a value between 0 and 100
+
+
+The program should request marks again.
+
+Repeat the test using 105.
+TC05 – Single student and single subject
+Input:
+Number of students: 1
+Number of subjects: 1
+
+Student: Rahul
+Subject: Python
+Marks: 85
+
+
+Expected result:
+- Total: 85.
+- Student average: 85.
+- Subject average: 85.
+- Highest mark: 85.
+- Lowest mark: 85.
+- No low-performing subjects.
+- Overall average: 85.
+TC06 – Duplicate names
+Input:
+Student 1: Anil
+Student 2: Anil
+
+
+Expected message:
+This name already exists. Enter a different name.
+
+
+The program should request a different student name.
+
+The same validation applies to subject names.

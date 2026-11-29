@@ -1,0 +1,27 @@
+Algorithm
+1. Start the program.
+2. Define electricity tariff slabs.
+3. Define fixed charge, surcharge, rebate and unusual-increase threshold.
+4. Ask the user for the number of households.
+5. Ask for the number of months.
+6. Create a list to store household records.
+7. For each household:
+   - Accept household name.
+   - Accept monthly electricity consumption.
+   - Validate each consumption value.
+   - Store monthly consumption in a list.
+8. For each household and month:
+   - Calculate the progressive energy charge.
+   - Calculate the fixed charge.
+   - Check whether a surcharge is applicable.
+   - Check whether a rebate is applicable.
+   - Calculate the final electricity bill.
+   - Store the bill details in a tuple.
+9. Display the monthly billing statement.
+10. Compare each month's bill with the previous month's bill.
+11. Calculate the percentage increase.
+12. If the increase exceeds 20%, identify it as unusual.
+13. Otherwise, classify the variation as normal.
+14. Display the monthly comparison report.
+15. Repeat until all households are processed.
+16. Stop the program.

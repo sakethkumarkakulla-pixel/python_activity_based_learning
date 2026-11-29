@@ -1,0 +1,31 @@
+Algorithm
+1. Start the program.
+2. Display the manufacturing analysis system title.
+3. Define the target profit margin.
+4. Ask the user for the number of products.
+5. Validate the product count.
+6. Create an empty product list.
+7. For every product:
+   - Accept product name.
+   - Accept production quantity.
+   - Accept material cost per unit.
+   - Accept labour cost per unit.
+   - Accept wastage percentage.
+   - Accept machine cost per unit.
+   - Accept selling price per unit.
+8. Validate all entered values.
+9. Calculate raw material costs.
+10. Calculate material wastage expenses.
+11. Calculate labour charges.
+12. Calculate machine operating costs.
+13. Calculate total production costs.
+14. Calculate total selling revenue.
+15. Calculate profit or loss.
+16. Calculate profit margin.
+17. Compare the profit margin with the target.
+18. Classify the product as meeting or not meeting the target.
+19. Store the calculated results.
+20. Repeat the calculations for all products.
+21. Calculate consolidated production expenses and revenue.
+22. Display the complete manufacturing report.
+23. Stop the program.

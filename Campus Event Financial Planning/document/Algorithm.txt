@@ -1,0 +1,30 @@
+Algorithm
+1. Start the program.
+2. Display the Campus Event Financial Planning System title.
+3. Accept the number of registered participants.
+4. Validate the participant count.
+5. Accept the venue rental cost.
+6. Accept the equipment rental cost.
+7. Accept catering cost per participant.
+8. Accept transportation cost per participant.
+9. Accept certificate cost per participant.
+10. Accept the registration fee per participant.
+11. Accept the sponsorship contribution.
+12. Validate all financial inputs.
+13. Calculate total fixed expenses.
+14. Calculate variable expenses per participant.
+15. Calculate total variable expenses.
+16. Calculate total event expenditure.
+17. Calculate total participant contributions.
+18. Calculate total available funds.
+19. Compare total available funds against total event expenditure.
+20. Determine the financial shortfall or surplus.
+21. Calculate the contribution margin per participant.
+22. Calculate the minimum registration count needed to break even.
+23. Check whether break-even is possible.
+24. Display all individual expenses.
+25. Display participant contributions and sponsorship.
+26. Display the financial shortfall or surplus.
+27. Display the minimum registration count.
+28. Display the final financial status.
+29. Stop the program.

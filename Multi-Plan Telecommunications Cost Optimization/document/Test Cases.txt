@@ -1,0 +1,113 @@
+Test Cases
+We will test normal inputs, boundary conditions, excess usage, invalid inputs and plan-selection rules.
+Test case table
+Test	Input / condition	Expected result
+TC01	1.5 GB, 200 calls, 50 SMS, 28 days, ₹250	Basic – ₹199
+TC02	8 GB, 800 calls, 400 SMS, 56 days, ₹450	Standard – ₹399
+TC03	20 GB, 1500 calls, 800 SMS, 84 days, ₹700	Premium – ₹599
+TC04	3 GB, 400 calls, 150 SMS, 28 days, ₹300	No suitable plan
+TC05	Exactly 2 GB, 300 calls, 100 SMS, 28 days, ₹199	Basic – ₹199
+TC06	2.5 GB, 300 calls, 100 SMS, 28 days, ₹250	Basic – ₹224
+TC07	1 GB, 100 calls, 50 SMS, 29 days, ₹450	Standard – ₹399
+TC08	Negative data usage	Invalid input rejected
+TC09	Decimal calling minutes	Invalid integer input rejected
+TC10	SMS count above 100000	Invalid input rejected
+TC11	Budget ₹0	No suitable plan
+TC12	6 GB, 300 calls, 100 SMS, 28 days, ₹399	Standard preferred in cost tie
+
+Detailed calculations
+TC01 – Basic plan
+
+Customer requirements:
+- Data: 1.5 GB
+- Calling: 200 minutes
+- SMS: 50
+- Validity: 28 days
+- Budget: ₹250
+Basic plan includes 2 GB, 300 calling minutes and 100 SMS.
+
+No excess usage charges apply.
+\[
+TotalCost=199+0=\boxed{₹199}
+\]
+
+Expected result: Basic plan recommended.
+
+TC02 – Standard plan
+
+Customer requirements:
+- Data: 8 GB
+- Calling: 800 minutes
+- SMS: 400
+- Validity: 56 days
+- Budget: ₹450
+Standard plan provides sufficient data, calling and SMS.
+\[
+TotalCost=₹399
+\]
+
+Basic plan costs ₹779 after excess charges and does not meet the validity requirement.
+
+Premium costs ₹599, which exceeds the budget.
+
+Expected result: Standard plan recommended.
+
+TC03 – Premium plan
+
+Customer requirements:
+- Data: 20 GB
+- Calling: 1500 minutes
+- SMS: 800
+- Validity: 84 days
+- Budget: ₹700
+Premium provides sufficient usage allowances.
+\[
+TotalCost=₹599
+\]
+
+Expected result: Premium plan recommended.
+
+TC04 – No suitable plan
+
+Customer requirements:
+- Data: 3 GB
+- Calling: 400 minutes
+- SMS: 150
+- Validity: 28 days
+- Budget: ₹300
+Basic excess charges:
+- Data: 1 × ₹50 = ₹50
+- Calling: 100 × ₹0.50 = ₹50
+- SMS: 50 × ₹0.10 = ₹5
+Total:
+\[
+199+50+50+5=₹304
+\]
+
+Standard costs ₹399 and Premium costs ₹599.
+
+All plans exceed the budget.
+
+Expected result: No suitable plan available.
+
+TC12 – Equal-cost comparison
+
+Customer requirements:
+- Data: 6 GB
+- Calling: 300 minutes
+- SMS: 100
+- Validity: 28 days
+- Budget: ₹399
+Basic:
+\[
+199+(4\times50)=₹399
+\]
+
+Standard:
+\[
+₹399
+\]
+
+Both plans are eligible and have equal costs.
+
+Expected result: Standard plan is recommended because it provides longer validity (56 days rather than 28 days).

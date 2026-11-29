@@ -1,0 +1,60 @@
+Test Cases
+We need to test normal inputs, boundary conditions, invalid inputs and multiple-patient scenarios.
+
+The following expected results were checked against the Python program's calculation logic.
+Test	Input / condition	Expected result
+TC01	Senior + low-income patient, partial payment	Final ₹9,550; partially paid
+TC02	Patient pays full bill	₹300; fully paid
+TC03	Low-income patient, no payment	₹2,500; unpaid
+TC04	Age exactly 60	Senior concession applies
+TC05	Income exactly ₹1,50,000	Income concession applies
+TC06	Age 59 and income ₹1,50,001	No concessions
+TC07	Age 130	Invalid input rejected
+TC08	Treatment charge −₹100	Invalid input rejected
+TC09	Payment greater than bill	Invalid payment rejected
+TC10	Same diagnostic test twice	Duplicate selection rejected
+TC11	Empty patient name	Name requested again
+TC12	Three different patients	Consolidated report generated
+
+Detailed test calculations
+TC01 – Senior citizen and low-income patient
+- Age: 65
+- Income: ₹1,00,000
+- Consultation: Specialist = ₹500
+- Blood test: ₹200
+- ECG: ₹400
+- Treatment: ₹10,000
+- Payment: ₹5,000
+Component	Amount
+Subtotal	₹11,100
+Senior concession	₹50
+Income concession	₹1,500
+Final bill	₹9,550
+Amount paid	₹5,000
+Outstanding	₹4,550
+
+Expected classification: PARTIALLY PAID
+
+TC02 – Fully paid patient
+
+Final bill = ₹300
+
+Amount paid = ₹300
+
+Expected classification: FULLY PAID
+
+TC03 – Unpaid patient
+
+Final bill = ₹2,500
+
+Amount paid = ₹0
+
+Expected classification: UNPAID
+
+TC09 – Invalid payment
+
+Final bill = ₹300.
+
+Attempted payment = ₹350.
+
+Expected result: The program rejects ₹350 and asks the user to enter another payment amount.

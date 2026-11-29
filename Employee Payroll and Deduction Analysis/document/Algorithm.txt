@@ -1,0 +1,30 @@
+Algorithm
+1. Start the program.
+2. Define salary allowance rates and deduction rates.
+3. Define progressive income tax slabs.
+4. Ask the user to enter the number of employees.
+5. Validate the employee count.
+6. For each employee:
+   - Enter employee ID.
+   - Enter employee name.
+   - Enter basic salary.
+   - Enter overtime hours.
+   - Enter performance incentive.
+7. Validate all employee information.
+8. Calculate HRA as 20% of basic salary.
+9. Calculate DA as 10% of basic salary.
+10. Calculate the normal hourly salary.
+11. Calculate overtime payment using the overtime multiplier.
+12. Calculate gross salary.
+13. Calculate PF as 12% of basic salary.
+14. Calculate income tax using progressive tax slabs.
+15. Check whether professional tax applies.
+16. Calculate total deductions.
+17. Calculate net salary.
+18. Store employee details and salary information in a list containing tuples.
+19. Display the individual salary statement.
+20. Repeat the process for all employees.
+21. Generate a consolidated payroll report.
+22. Calculate total gross payroll, total deductions and total net payroll.
+23. Display the final report.
+24. Stop the program.

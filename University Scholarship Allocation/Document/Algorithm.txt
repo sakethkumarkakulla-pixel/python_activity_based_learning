@@ -1,0 +1,20 @@
+Algorithm
+The algorithm describes the step-by-step logic used to solve the problem.
+1. Start the program.
+2. Define the scholarship eligibility criteria and available quota.
+3. Ask the user to enter the number of student applicants.
+4. Accept each student's name.
+5. Accept marks in all five subjects.
+6. Validate that every subject mark is between 0 and 100.
+7. Calculate the student's aggregate percentage.
+8. Accept attendance percentage and annual family income.
+9. Check the aggregate, subject-wise marks, attendance and income conditions.
+10. If the student fails any condition, classify the student as ineligible and display the reason.
+11. Otherwise, add the student to the eligible applicants list.
+12. Repeat the process until all applicants are evaluated.
+13. Sort eligible students by aggregate percentage in descending order.
+14. Apply attendance, income and alphabetical order as tie-breakers.
+15. Display the final merit list.
+16. Award scholarships to the first three eligible students.
+17. Display the total number of selected and waitlisted students.
+18. Stop the program.

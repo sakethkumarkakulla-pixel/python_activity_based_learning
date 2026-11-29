@@ -1,0 +1,74 @@
+Assumptions
+The assignment does not prescribe specific manufacturing rates or a numerical profit target. Therefore, the following are demonstration assumptions.
+A. Manufacturing parameters
+Parameter	Demonstration assumption
+Minimum products	1
+Maximum products	20
+Production quantity	1–100,000 units
+Material cost per unit	₹0–₹1,000,000
+Labour cost per unit	₹0–₹1,000,000
+Machine cost per unit	₹0–₹1,000,000
+Wastage percentage	0–100%
+Selling price per unit	₹0.01–₹1,000,000
+Target profit margin	20%
+
+B. Sample manufacturing data
+Product	Quantity	Material/unit	Labour/unit	Wastage	Machine/unit	Selling/unit
+Wooden Chair	100	₹500	₹150	5%	₹50	₹850
+Steel Table	50	₹900	₹250	10%	₹100	₹1,600
+Notebook	500	₹20	₹5	2%	₹2	₹40
+
+C. Important formulas
+1. Raw material cost
+\[
+MaterialCost=Quantity\times MaterialCostPerUnit
+\]
+
+2. Material wastage cost
+\[
+WastageCost=MaterialCost\times\frac{WastagePercentage}{100}
+\]
+
+3. Total material expense
+\[
+TotalMaterial=MaterialCost+WastageCost
+\]
+
+4. Labour charges
+\[
+LabourCost=Quantity\times LabourCostPerUnit
+\]
+
+5. Machine operating cost
+\[
+MachineCost=Quantity\times MachineCostPerUnit
+\]
+
+6. Total production cost
+\[
+TotalCost=TotalMaterial+LabourCost+MachineCost
+\]
+
+7. Total selling revenue
+\[
+Revenue=Quantity\times SellingPricePerUnit
+\]
+
+8. Profit or loss
+\[
+Profit=Revenue-TotalCost
+\]
+
+9. Profit margin
+\[
+ProfitMargin=\frac{Profit}{Revenue}\times100
+\]
+
+10. Profit target condition
+\[
+ProfitMargin\geq20\%
+\]
+
+If the profit margin is at least 20%, the product meets the demonstration profit target.
+
+Otherwise, it does not meet the target.

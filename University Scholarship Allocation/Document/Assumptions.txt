@@ -1,0 +1,40 @@
+Assumptions
+Your college assignment specifies the evaluation factors but does not prescribe numerical thresholds, subject names, tie-breaking order or scholarship quota. Therefore, the following are demonstration assumptions, not official college scholarship rules.
+3.1 Eligibility criteria
+Parameter	Demonstration requirement
+Number of subjects	5
+Maximum marks per subject	100
+Minimum aggregate percentage	75%
+Minimum subject marks	40
+Minimum attendance	75%
+Maximum annual family income	₹2,50,000
+Available scholarships	3
+
+3.2 Subject details
+We will use these five subjects for demonstration:
+1. Mathematics
+2. Physics
+3. Chemistry
+4. Python Programming
+5. English
+Aggregate percentage:
+\[
+\text{Aggregate} =
+\frac{\text{Total marks obtained}}{500}\times100
+\]
+
+3.3 Eligibility decision
+An applicant is eligible only when all four conditions are satisfied:
+- Aggregate percentage is at least 75%.
+- Every subject mark is at least 40.
+- Attendance is at least 75%.
+- Annual family income does not exceed ₹2,50,000.
+3.4 Ranking and tie-breaking rules
+Eligible students will be ranked using this priority:
+1. Higher aggregate percentage.
+2. Higher attendance percentage.
+3. Lower annual family income.
+4. Alphabetical order of student name if all previous values are equal.
+Only the first three eligible students will receive scholarships.
+
+Important: The scholarship quota and all numerical criteria can be changed if your faculty provides different requirements.

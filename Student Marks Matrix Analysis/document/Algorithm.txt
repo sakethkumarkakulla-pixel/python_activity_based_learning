@@ -1,0 +1,25 @@
+Algorithm
+1. Start the program.
+2. Display the project title.
+3. Accept the number of students.
+4. Accept the number of subjects.
+5. Validate both inputs.
+6. Create an empty list to store student names.
+7. Create an empty list to store subject names.
+8. Accept student names and validate that they are not empty or duplicated.
+9. Accept subject names and validate that they are not empty or duplicated.
+10. Create an empty marks matrix.
+11. For each student:
+    - Create an empty marks row.
+    - Accept marks for every subject.
+    - Validate that each mark is between 0 and 100.
+    - Add the marks to the row.
+    - Add the completed row to the matrix.
+12. Calculate each student's total and average.
+13. Calculate each subject's total and average.
+14. Identify the highest and lowest marks.
+15. Identify the student with the highest average.
+16. Identify subjects with averages below 80.
+17. Calculate the overall class average.
+18. Display the complete academic analysis report.
+19. Stop the program.

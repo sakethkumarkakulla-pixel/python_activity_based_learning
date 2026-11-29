@@ -1,0 +1,55 @@
+Assumptions
+The original assignment does not provide actual telecom operators, recharge prices or excess usage rates. Therefore, the following are demonstration assumptions created for this project.
+
+These are not actual Jio, Airtel, Vi or BSNL recharge prices.
+3.1 Available mobile plans
+We will use the following three demonstration plans.
+Plan	Price	Validity	Data	Calling	SMS
+Basic	₹199	28 days	2 GB	300 min	100
+Standard	₹399	56 days	10 GB	1,000 min	500
+Premium	₹599	84 days	25 GB	2,000 min	1,000
+
+3.2 Excess usage charges
+If the customer exceeds the included plan limits, additional charges will apply.
+Usage type	Excess charge
+Additional data	₹50 per GB
+Additional calling	₹0.50 per minute
+Additional SMS	₹0.10 per SMS
+
+Demonstration assumption: Partial excess usage is charged proportionately. For example, 0.5 GB of additional data costs ₹25.
+3.3 Customer requirements
+The customer must enter:
+- Expected data usage in GB.
+- Expected calling minutes.
+- Expected SMS count.
+- Required validity in days.
+- Maximum available budget in rupees.
+3.4 Eligibility conditions
+A mobile plan is eligible only if all three conditions are satisfied:
+1. Plan validity must be equal to or greater than required validity.
+2. Total estimated cost must not exceed the customer's budget.
+3. All entered usage requirements must be non-negative and within the program's input limits.
+3.5 Total estimated cost
+\[
+\text{Total Cost}=\text{Plan Price}+\text{Excess Charges}
+\]
+
+Where:
+\[
+\text{Excess Charges}=
+\text{Data Charge}+\text{Voice Charge}+\text{SMS Charge}
+\]
+
+3.6 Best-plan selection
+Among all eligible plans, the program will select the plan having the lowest total estimated cost.
+
+If two plans have the same estimated cost, the plan with longer validity will be preferred.
+3.7 Input validation
+Input	Allowed range
+Data usage	0–1000 GB
+Calling minutes	0–100000
+SMS count	0–100000
+Required validity	1–365 days
+Budget	₹0–₹100000
+
+If no plan meets all conditions, the program must clearly display that no suitable plan is available.

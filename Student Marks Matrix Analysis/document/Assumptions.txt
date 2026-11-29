@@ -1,0 +1,54 @@
+Assumptions
+The following values are demonstration assumptions because the assignment question does not prescribe specific student records or thresholds.
+A. Sample academic data
+Student	Mathematics	Physics	Programming	English
+Anil	85	78	92	88
+Bhavya	90	88	95	91
+Chandu	65	72	68	70
+Divya	78	82	75	80
+
+B. Program assumptions
+Parameter	Assumption
+Number of students	1–50
+Number of subjects	1–20
+Minimum marks	0
+Maximum marks	100
+Low-performance threshold	80
+Marks type	Whole numbers
+Student names	Must not be empty or duplicated
+Subject names	Must not be empty or duplicated
+
+C. Calculation formulas
+1. Student total
+\[
+Total_i=\sum_{j=1}^{n} Marks_{ij}
+\]
+
+2. Student average
+\[
+Average_i=\frac{Total_i}{n}
+\]
+
+3. Subject average
+\[
+SubjectAverage_j=
+\frac{\sum_{i=1}^{m}Marks_{ij}}{m}
+\]
+
+4. Overall class average
+\[
+ClassAverage=
+\frac{\text{Sum of all marks}}{m\times n}
+\]
+
+Where:
+- \(m\) = number of students.
+- \(n\) = number of subjects.
+5. Low-performance condition
+
+A subject is classified as low-performing when:
+\[
+SubjectAverage<80
+\]
+
+The threshold of 80 is an academic demonstration assumption, not a college-prescribed rule.

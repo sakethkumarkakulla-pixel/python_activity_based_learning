@@ -1,0 +1,85 @@
+Assumptions
+The college assignment does not specify exchange rates, conversion fees or a particular travel budget. Therefore, the following are demonstration assumptions.
+A. System assumptions
+Parameter	Demonstration assumption
+Number of expense records	1–50
+Minimum travel budget	₹0.01
+Maximum travel budget	₹1,000,000,000
+Expense amount	Greater than ₹0
+Exchange rate	Greater than ₹0
+Currency conversion fee	2%
+Base currency	Indian Rupee (INR)
+Currency code	Three alphabetic characters
+Decimal precision	2 decimal places
+
+B. Sample travel expenses
+For demonstration, we will use the following exchange rates. These are illustrative rates, not live market rates.
+Expense category	Currency	Amount	Exchange rate
+Accommodation	USD	300	₹83
+Food	EUR	120	₹90
+Transport	GBP	80	₹105
+Shopping	USD	100	₹83
+
+C. Mathematical formulas
+1. Converted expense
+\[
+ConvertedExpense=ForeignAmount\times ExchangeRate
+\]
+
+2. Currency conversion fee
+\[
+ConversionFee=ConvertedExpense\times\frac{2}{100}
+\]
+
+3. Total expense including fee
+\[
+TotalExpense=ConvertedExpense+ConversionFee
+\]
+
+4. Total travel expenditure
+\[
+TotalSpending=\sum TotalExpense
+\]
+
+5. Remaining budget
+\[
+RemainingBudget=Budget-TotalSpending
+\]
+
+If the result is positive, the traveller is within budget.
+
+6. Excess spending
+\[
+ExcessSpending=TotalSpending-Budget
+\]
+
+If the result is positive, the traveller has exceeded the budget.
+
+7. Budget utilization percentage
+\[
+BudgetUtilization=\frac{TotalSpending}{Budget}\times100
+\]
+
+8. Largest expense category
+
+The category having the highest combined expenditure, including conversion fees, is identified as the largest expense category.
+D. Sample calculation
+For accommodation:
+- Foreign amount = 300 USD
+- Exchange rate = ₹83
+Converted expense:
+\[
+300\times83=₹24,900
+\]
+
+Conversion fee:
+\[
+24900\times\frac{2}{100}=₹498
+\]
+
+Total accommodation expense:
+\[
+24900+498=₹25,398
+\]
+
+The same calculations are performed for all expense records.

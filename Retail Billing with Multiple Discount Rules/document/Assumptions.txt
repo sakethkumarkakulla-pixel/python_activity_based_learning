@@ -1,0 +1,84 @@
+Assumptions
+The assignment does not prescribe specific product prices, tax rates or discount percentages. Therefore, the following are demonstration assumptions for this project.
+A. Product categories and tax rates
+Category	Demonstration tax rate
+Grocery	5%
+Clothing	12%
+Electronics	18%
+Books	0%
+
+These rates are illustrative academic values, not a statement of actual applicable GST rates.
+B. Discount rules
+Purchase subtotal	Discount
+Below ₹2,000	0%
+₹2,000–₹4,999.99	5%
+₹5,000 and above	10%
+
+Maximum discount limit: ₹1,000
+
+If the calculated discount exceeds ₹1,000, the discount will be restricted to ₹1,000.
+C. Billing assumptions
+Parameter	Assumption
+Minimum products	1
+Maximum products	50
+Minimum quantity	1
+Maximum quantity per product	1,000
+Minimum unit price	₹0.01
+Maximum unit price	₹1,000,000
+Currency	Indian Rupees
+Product categories	Grocery, Clothing, Electronics, Books
+Discount calculation	Based on total pre-tax subtotal
+Tax calculation	After discount
+Rounding	Two decimal places
+
+D. Important formulas
+1. Individual product amount
+\[
+ProductAmount=UnitPrice\times Quantity
+\]
+
+2. Total subtotal
+\[
+Subtotal=\sum ProductAmount
+\]
+
+3. Discount calculation
+\[
+Discount=
+\begin{cases}
+0 & Subtotal<2000\\
+Subtotal\times0.05 & 2000\leq Subtotal<5000\\
+Subtotal\times0.10 & Subtotal\geq5000
+\end{cases}
+\]
+
+4. Maximum concession
+\[
+FinalDiscount=\min(Discount,1000)
+\]
+
+5. Discount allocation
+
+The total discount is distributed proportionately across all product lines.
+\[
+LineDiscount=
+FinalDiscount\times
+\frac{ProductAmount}{Subtotal}
+\]
+
+6. Taxable amount
+\[
+TaxableAmount=ProductAmount-LineDiscount
+\]
+
+7. Category-specific tax
+\[
+Tax=TaxableAmount\times\frac{TaxRate}{100}
+\]
+
+8. Final bill
+\[
+FinalBill=Subtotal-FinalDiscount+TotalTax
+\]
+
+This approach ensures that each product receives its appropriate category-specific tax treatment after the overall discount.

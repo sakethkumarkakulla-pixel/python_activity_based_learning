@@ -1,0 +1,66 @@
+Assumptions
+Important: The original assignment does not provide specific salary percentages, tax slabs or deduction rates. The following are demonstration assumptions for our academic project, not official government tax rules or actual company policies.
+3.1 Salary components
+Component	Demonstration rule
+Basic salary	Entered by user
+HRA	20% of basic salary
+DA	10% of basic salary
+Overtime	1.5 times normal hourly rate
+Incentive	Entered by user
+
+3.2 Overtime calculation
+Assume:
+- 26 working days per month.
+- 8 working hours per day.
+- Overtime rate is 1.5 times normal hourly salary.
+\[
+HourlyRate=\frac{BasicSalary}{26\times8}
+\]
+
+\[
+OvertimePay=OvertimeHours\times HourlyRate\times1.5
+\]
+
+3.3 Gross salary
+\[
+GrossSalary=Basic+HRA+DA+Overtime+Incentives
+\]
+
+3.4 Provident Fund deduction
+PF is assumed to be 12% of basic salary.
+\[
+PF=BasicSalary\times0.12
+\]
+
+3.5 Progressive income tax
+The following demonstration monthly tax slabs will be used.
+Monthly gross salary slab	Tax rate
+First ₹20,000	0%
+Next ₹30,000	5%
+Next ₹30,000	10%
+Above ₹80,000	15%
+
+This is a marginal progressive calculation: each rate applies only to the portion falling within its slab.
+3.6 Professional tax
+For demonstration purposes:
+- Gross salary up to ₹15,000: ₹0.
+- Gross salary above ₹15,000: ₹200.
+3.7 Net salary
+\[
+NetSalary=GrossSalary-TotalDeductions
+\]
+
+Where:
+\[
+TotalDeductions=PF+IncomeTax+ProfessionalTax
+\]
+
+3.8 Input validation
+- Employee name cannot be empty.
+- Employee ID cannot be empty or duplicated.
+- Basic salary must be greater than zero.
+- Overtime hours must be between 0 and 100.
+- Incentives cannot be negative.
+- Number of employees must be between 1 and 50.
+- All calculated deductions must be non-negative.
+- Net salary cannot be negative.

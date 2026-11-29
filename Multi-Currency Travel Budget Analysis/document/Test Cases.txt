@@ -1,0 +1,148 @@
+Test Cases
+We will use eight test cases to verify the program.
+Test case summary
+Test	Scenario	Expected result
+TC01	Multiple currencies and categories	Correct conversion and budget report
+TC02	Budget exactly matches spending	Within budget
+TC03	Spending below budget	Remaining budget calculated
+TC04	Spending exceeds budget	Excess amount calculated
+TC05	Repeated expense categories	Expenses grouped correctly
+TC06	Invalid currency code	Rejected and requested again
+TC07	Zero expense amount	Rejected and requested again
+TC08	Zero exchange rate	Rejected and requested again
+
+TC01 – Multiple currency travel expenses
+Input:
+Category	Currency	Amount	Rate
+Accommodation	USD	300	83
+Food	EUR	120	90
+Transport	GBP	80	105
+Shopping	USD	100	83
+
+Travel budget: ₹50,000.
+
+Expected calculations:
+Category	Converted amount	Fee (2%)	Total expense
+Accommodation	₹24,900	₹498	₹25,398
+Food	₹10,800	₹216	₹11,016
+Transport	₹8,400	₹168	₹8,568
+Shopping	₹8,300	₹166	₹8,466
+Total	₹52,400	₹1,048	₹53,448
+
+Final results:
+- Total expenditure: ₹53,448
+- Travel budget: ₹50,000
+- Excess spending: ₹3,448
+- Budget utilization: 106.90%
+- Largest category: Accommodation
+- Largest category expenditure: ₹25,398
+Expected status: BUDGET EXCEEDED
+TC02 – Spending exactly matches budget
+Input:
+Travel budget: 10200
+
+Category: Accommodation
+Currency: USD
+Amount: 100
+Exchange rate: 100
+
+
+Expected:
+- Converted expense: ₹10,000
+- Conversion fee: ₹200
+- Total expenditure: ₹10,200
+- Remaining budget: ₹0
+- Budget utilization: 100%
+Status: WITHIN BUDGET.
+TC03 – Spending below budget
+Input:
+Travel budget: 20000
+
+Category: Food
+Currency: EUR
+Amount: 100
+Exchange rate: 100
+
+
+Expected:
+- Converted expense: ₹10,000
+- Conversion fee: ₹200
+- Total expenditure: ₹10,200
+- Remaining budget: ₹9,800
+- Budget utilization: 51%
+Status: WITHIN BUDGET.
+TC04 – Spending exceeds budget
+Input:
+Travel budget: 10000
+
+Category: Shopping
+Currency: USD
+Amount: 150
+Exchange rate: 100
+
+
+Expected:
+- Converted expense: ₹15,000
+- Conversion fee: ₹300
+- Total expenditure: ₹15,300
+- Excess spending: ₹5,300
+- Budget utilization: 153%
+Status: BUDGET EXCEEDED.
+TC05 – Repeated expense categories
+Input:
+Travel budget: 30000
+
+Expense 1:
+Category: Food
+Currency: USD
+Amount: 100
+Exchange rate: 80
+
+Expense 2:
+Category: Food
+Currency: EUR
+Amount: 50
+Exchange rate: 100
+
+
+Expected:
+Expense	Total including fee
+Food – USD	₹8,160
+Food – EUR	₹5,100
+Food category total	₹13,260
+
+Total expenditure: ₹13,260.
+
+Largest category: Food.
+
+Remaining budget: ₹16,740.
+TC06 – Invalid currency code
+Input:
+Enter currency code: US
+
+
+Expected message:
+Invalid currency code. Enter three letters.
+
+
+The program requests the currency code again.
+TC07 – Zero foreign currency amount
+Input:
+Enter foreign currency amount: 0
+
+
+Expected message:
+Invalid input. Enter a value greater than 0
+
+
+The program requests the amount again.
+TC08 – Zero exchange rate
+Input:
+Enter exchange rate (INR per currency unit): 0
+
+
+Expected message:
+Invalid input. Enter a value greater than 0
+
+
+The program requests the exchange rate again.

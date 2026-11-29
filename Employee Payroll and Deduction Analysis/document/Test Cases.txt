@@ -1,0 +1,65 @@
+Test Cases
+The following test cases cover normal calculations, progressive tax boundaries, special conditions and invalid inputs.
+
+All expected amounts are calculated using the demonstration rules defined in Section 3.
+Test case table
+Test	Input / condition	Expected result
+TC01	Basic ₹30,000; 5 overtime hours; incentive ₹2,000	Net salary ₹37,177.64
+TC02	Basic ₹15,000; no overtime; no incentive	Net salary ₹17,500
+TC03	Basic ₹50,000; 10 overtime hours; incentive ₹5,000	Net salary ₹63,545.19
+TC04	Basic ₹10,000; no overtime; no incentive	Net salary ₹11,800
+TC05	Gross salary exactly ₹20,000	Income tax = ₹0
+TC06	Gross salary exactly ₹50,000	Income tax = ₹1,500
+TC07	Gross salary exactly ₹80,000	Income tax = ₹4,500
+TC08	Basic salary = −₹5,000	Invalid input rejected
+TC09	Overtime hours = 150	Invalid input rejected
+TC10	Duplicate employee ID	Program requests another ID
+TC11	Empty employee name	Program requests name again
+TC12	Incentive = −₹500	Invalid input rejected
+
+Detailed calculations
+TC01 – Employee with overtime and incentive
+Salary component	Amount
+Basic salary	₹30,000.00
+HRA	₹6,000.00
+DA	₹3,000.00
+Overtime	₹1,081.73
+Incentive	₹2,000.00
+Gross salary	₹42,081.73
+PF	₹3,600.00
+Income tax	₹1,104.09
+Professional tax	₹200.00
+Total deductions	₹4,904.09
+Net salary	₹37,177.64
+
+TC02 – Employee below the income-tax threshold
+- Basic salary: ₹15,000
+- HRA: ₹3,000
+- DA: ₹1,500
+- Overtime: ₹0
+- Incentive: ₹0
+Gross salary = ₹19,500.
+
+PF = ₹1,800.
+
+Income tax = ₹0.
+
+Professional tax = ₹200.
+
+Net salary = ₹19,500 − ₹2,000 = ₹17,500.
+
+TC03 – Employee in the 10% progressive slab
+- Basic salary: ₹50,000
+- HRA: ₹10,000
+- DA: ₹5,000
+- Overtime: ₹3,605.77
+- Incentive: ₹5,000
+Gross salary = ₹73,605.77.
+
+Income tax:
+- ₹20,000 at 0% = ₹0.
+- ₹30,000 at 5% = ₹1,500.
+- ₹23,605.77 at 10% = ₹2,360.58.
+Total income tax = ₹3,860.58.
+
+Net salary = ₹63,545.19.
